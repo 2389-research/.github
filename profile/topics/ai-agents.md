@@ -44,6 +44,7 @@
 | [firebase\-development](https://github.com/2389-research/firebase-development) | Firebase project workflows including setup, features, debugging, and validation | 2 |
 | [git\-repo\-prep](https://github.com/2389-research/git-repo-prep) | Prepare codebases for public/open\-source release and audit them for openness \- full lifecycle prep or standalone review | 2 |
 | [terminal\-title](https://github.com/2389-research/terminal-title) | Automatically updates terminal title with emoji \+ project \+ topic context for quick visual cues when switching terminals | 2 |
+| [barnstormer](https://github.com/2389-research/barnstormer) | Collaborative specification builder with AI agents, event\-sourced history, and a live web interface\. | 1 |
 | [better\-dev](https://github.com/2389-research/better-dev) | \[meta\] better development: CSS workflows, Firebase development, code quality, real testing, parallel exploration, documentation verification, and token\-efficient codegen | 1 |
 | [coven\-openclaw](https://github.com/2389-research/coven-openclaw) (archived) | Coven Gateway channel plugin for OpenClaw — gRPC AgentStream bridge | 1 |
 | [fleet\-control](https://github.com/2389-research/fleet-control) | CLI, terminal UI, and API for monitoring AI coding agents in tmux, classifying activity, and recording session history\. | 1 |
@@ -53,7 +54,6 @@
 | [slack\-mcp](https://github.com/2389-research/slack-mcp) | Slack workspace integration MCP server \- create channels, invite users, post messages, manage threads for team collaboration | 1 |
 | [sysadmin](https://github.com/2389-research/sysadmin) | \[meta\] system administration: structured Linux maintenance and diagnostics | 1 |
 | [tux](https://github.com/2389-research/tux) | Multi\-language TUI library for multi\-agent terminal interfaces | 1 |
-| [barnstormer](https://github.com/2389-research/barnstormer) | Collaborative specification builder with AI agents, event\-sourced history, and a live web interface\. | 0 |
 | [coven\-proto](https://github.com/2389-research/coven-proto) | Canonical protobuf definitions for Coven agent\-to\-gateway communication and bidirectional streaming\. | 0 |
 | [mux\-evals](https://github.com/2389-research/mux-evals) | Language\-agnostic eval framework for mux implementations | 0 |
 | [mux\-rs](https://github.com/2389-research/mux-rs) | Rust library for building AI agents with tool support and MCP integration | 0 |

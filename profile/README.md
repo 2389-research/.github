@@ -16,7 +16,7 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Recent activity
 
-- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-11-28
+- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-11-30
 - [crewboard](https://github.com/2389-research/crewboard) — Cross\-session, cross\-machine agent coordination: claim\-as\-lock, heartbeat TTL, board\-as\-record over a shared artifact host\. One CLI, any board\. — pushed 2026-11-28
 - [workers\-bounded](https://github.com/2389-research/workers-bounded) — Bounded\-memory primitives for Cloudflare Workers: readCapped \(refuse\-before\-read\), streamParts \(byte\-budgeted streaming with frame\-boundary cuts\), mergeJoinPages — plus the memory\-hazard grep and the doctrine that bounds the common case — pushed 2026-11-27
 - [barnstormer](https://github.com/2389-research/barnstormer) — Collaborative specification builder with AI agents, event\-sourced history, and a live web interface\. — pushed 2026-11-27
@@ -27,7 +27,7 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Latest releases
 
-- [spaceport: v20261128\.3 — Spaceport 20261128\.3 \(macOS preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261128.3) — 2026-11-28 · prerelease
+- [spaceport: v20261129\.2 — Spaceport 20261129\.2 \(macOS preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261129.2) — 2026-11-30 · prerelease
 - [mcp\-socialmedia: v1\.2\.0 — v1\.2\.0 — Security audit remediation](https://github.com/2389-research/mcp-socialmedia/releases/tag/v1.2.0) — 2026-11-23
 - [pact: v1\.2\.0](https://github.com/2389-research/pact/releases/tag/v1.2.0) — 2026-11-12
 - [ccvault: v0\.4\.0](https://github.com/2389-research/ccvault/releases/tag/v0.4.0) — 2026-11-05
