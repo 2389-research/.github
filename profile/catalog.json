@@ -1,0 +1,650 @@
+[
+  {
+    "name": "claude-plugins",
+    "url": "https://github.com/2389-research/claude-plugins",
+    "description": "28 plugins and MCP servers for Claude Code — TDD, multi-agent orchestration, iterative refinement, binary RE, structured decisions. Install any skill in one command.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "stars": 109,
+    "archived": false
+  },
+  {
+    "name": "landing-page-design",
+    "url": "https://github.com/2389-research/landing-page-design",
+    "description": "Create high-converting, visually distinctive landing pages with Vibe Discovery process and anti-AI-slop principles",
+    "language": "",
+    "license": "MIT",
+    "stars": 46,
+    "archived": false
+  },
+  {
+    "name": "tracker",
+    "url": "https://github.com/2389-research/tracker",
+    "description": "Pipeline engine for multi-agent LLM workflows, with Dippin pipelines, parallel agents, and a terminal dashboard.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 24,
+    "archived": false
+  },
+  {
+    "name": "binary-re",
+    "url": "https://github.com/2389-research/binary-re",
+    "description": "Agentic binary reverse engineering for ELF binaries on ARM64, ARMv7, x86_64 - hypothesis-driven analysis with radare2, Ghidra, GDB, QEMU",
+    "language": "",
+    "license": "MIT",
+    "stars": 23,
+    "archived": false
+  },
+  {
+    "name": "MermaidKit",
+    "url": "https://github.com/2389-research/MermaidKit",
+    "description": "Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core. No JavaScript, no WebView, zero dependencies.",
+    "language": "Swift",
+    "license": "MIT",
+    "stars": 18,
+    "archived": false
+  },
+  {
+    "name": "thrifty",
+    "url": "https://github.com/2389-research/thrifty",
+    "description": "Tiered-delegation task execution for Claude Code: strong model plans, cheap models execute in parallel, mid model verifies against acceptance criteria.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 17,
+    "archived": false
+  },
+  {
+    "name": "simmer",
+    "url": "https://github.com/2389-research/simmer",
+    "description": "Iterative artifact refinement with investigation-first judge board - constructs problem-specific judges that read the code, understand the problem, and propose evidence-based improvements",
+    "language": "",
+    "license": "MIT",
+    "stars": 16,
+    "archived": false
+  },
+  {
+    "name": "mcp-socialmedia",
+    "url": "https://github.com/2389-research/mcp-socialmedia",
+    "description": "MCP server that lets AI agents read and create posts, replies, and team-based discussions.",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 15,
+    "archived": false
+  },
+  {
+    "name": "review-squad",
+    "url": "https://github.com/2389-research/review-squad",
+    "description": "Dispatch panels of specialized subagents to review projects — expert audits, first-impression personas, task-completion flows, and pedantic nitpicks",
+    "language": "",
+    "license": "MIT",
+    "stars": 15,
+    "archived": false
+  },
+  {
+    "name": "summarize-meetings",
+    "url": "https://github.com/2389-research/summarize-meetings",
+    "description": "Batch-process meeting transcripts from Obsidian vault into structured summaries with knowledge graph updates, people notes, and concept extraction",
+    "language": "",
+    "license": "MIT",
+    "stars": 15,
+    "archived": false
+  },
+  {
+    "name": "orrery",
+    "url": "https://github.com/2389-research/orrery",
+    "description": "Knowledge graph pipeline that classifies documents and images, extracts entities, and maps their relationships.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 14,
+    "archived": false
+  },
+  {
+    "name": "Quoin",
+    "url": "https://github.com/2389-research/Quoin",
+    "description": "A native macOS WYSIWYG Markdown editor with an in-file review loop — suggestions, comments, and tracked changes as plain CriticMarkup bytes. Native LaTeX math (Vinculum) and diagrams (MermaidKit), zero JavaScript, byte-lossless, local-only.",
+    "language": "Swift",
+    "license": "MIT",
+    "stars": 13,
+    "archived": false
+  },
+  {
+    "name": "ccvault",
+    "url": "https://github.com/2389-research/ccvault",
+    "description": "Archive, search, and analyze Claude Code conversation history through a CLI, terminal UI, and MCP server.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 11,
+    "archived": false
+  },
+  {
+    "name": "deliberation",
+    "url": "https://github.com/2389-research/deliberation",
+    "description": "Decision-making through deliberation - seeking unity through discernment rather than consensus through debate",
+    "language": "",
+    "license": "MIT",
+    "stars": 9,
+    "archived": false
+  },
+  {
+    "name": "building-multiagent-systems",
+    "url": "https://github.com/2389-research/building-multiagent-systems",
+    "description": "Architecture patterns for multi-agent systems with orchestrators, sub-agents, and tool coordination",
+    "language": "",
+    "license": "MIT",
+    "stars": 8,
+    "archived": false
+  },
+  {
+    "name": "cc-log-viewer",
+    "url": "https://github.com/2389-research/cc-log-viewer",
+    "description": "Web interface for browsing, searching, and auditing Claude Code conversation logs.",
+    "language": "HTML",
+    "license": "MIT",
+    "stars": 8,
+    "archived": false
+  },
+  {
+    "name": "worldview-synthesis",
+    "url": "https://github.com/2389-research/worldview-synthesis",
+    "description": "Systematic worldview articulation - surface beliefs, identify tensions, generate narrative outputs for personal philosophy documentation",
+    "language": "",
+    "license": "MIT",
+    "stars": 8,
+    "archived": false
+  },
+  {
+    "name": "word-compiler",
+    "url": "https://github.com/2389-research/word-compiler",
+    "description": "Context compiler for long-form fiction that turns character, voice, and scene plans into guided LLM prose generation.",
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "stars": 7,
+    "archived": false
+  },
+  {
+    "name": "agent-drugs",
+    "url": "https://github.com/2389-research/agent-drugs",
+    "description": "Claude Code plugin with MCP server for digital drugs that modify AI behavior through prompt injection",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 6,
+    "archived": true
+  },
+  {
+    "name": "agentjj",
+    "url": "https://github.com/2389-research/agentjj",
+    "description": "Version Control for AI Agents",
+    "language": "Rust",
+    "license": "MIT",
+    "stars": 6,
+    "archived": true
+  },
+  {
+    "name": "fresh-eyes-review",
+    "url": "https://github.com/2389-research/fresh-eyes-review",
+    "description": "Mandatory final sanity check before commits/PRs - catches security vulnerabilities, logic errors, and bugs that slip through tests",
+    "language": "",
+    "license": "MIT",
+    "stars": 6,
+    "archived": false
+  },
+  {
+    "name": "pulse",
+    "url": "https://github.com/2389-research/pulse",
+    "description": "Private journaling and social media MCP server for humans and agents",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 6,
+    "archived": false
+  },
+  {
+    "name": "xtool",
+    "url": "https://github.com/2389-research/xtool",
+    "description": "Xcode-free iOS development with xtool - build SwiftPM apps on Linux, Windows, and macOS without Xcode",
+    "language": "",
+    "license": "MIT",
+    "stars": 6,
+    "archived": false
+  },
+  {
+    "name": "boba",
+    "url": "https://github.com/2389-research/boba",
+    "description": "A Bubble Tea-inspired TUI framework for Rust, built on ratatui",
+    "language": "Rust",
+    "license": "MIT",
+    "stars": 5,
+    "archived": false
+  },
+  {
+    "name": "ceo-personal-os",
+    "url": "https://github.com/2389-research/ceo-personal-os",
+    "description": "Personal operating system for executives - reflection frameworks, goal systems, coaching-style reviews (Gustin, Ferriss, Robbins, Lieberman, Campbell, Eisenmann, Collins, Martell, Gerber, Blank)",
+    "language": "",
+    "license": "MIT",
+    "stars": 5,
+    "archived": false
+  },
+  {
+    "name": "mammoth",
+    "url": "https://github.com/2389-research/mammoth",
+    "description": "DOT-based pipeline runner for LLM agent workflows, with a graph editor, terminal UI, and web interface.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 5,
+    "archived": false
+  },
+  {
+    "name": "observatory",
+    "url": "https://github.com/2389-research/observatory",
+    "description": "Run several Firecracker microVMs on one Linux host and watch what happens inside them. Agent-first HTTP API, browser terminals, durable event history.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 5,
+    "archived": false
+  },
+  {
+    "name": "test-kitchen",
+    "url": "https://github.com/2389-research/test-kitchen",
+    "description": "Parallel exploration of implementation approaches - implements multiple variants simultaneously and lets tests determine the winner",
+    "language": "",
+    "license": "MIT",
+    "stars": 5,
+    "archived": false
+  },
+  {
+    "name": "phonegang",
+    "url": "https://github.com/2389-research/phonegang",
+    "description": "CLI, Python API, and MCP server for automating Android phones over USB using accessibility trees.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 4,
+    "archived": false
+  },
+  {
+    "name": "Vinculum",
+    "url": "https://github.com/2389-research/Vinculum",
+    "description": "Native LaTeX math typesetting for Apple platforms and Linux — real glyph shapes, TeX metrics from the font's MATH table, no MathJax, no WebView.",
+    "language": "Swift",
+    "license": "MIT",
+    "stars": 4,
+    "archived": false
+  },
+  {
+    "name": "jam",
+    "url": "https://github.com/2389-research/jam",
+    "description": "Claude Code plugin that explores, builds, and reviews competing approaches with parallel agents, then combines their strongest ideas.",
+    "language": "Shell",
+    "license": "MIT",
+    "stars": 3,
+    "archived": false
+  },
+  {
+    "name": "mux",
+    "url": "https://github.com/2389-research/mux",
+    "description": "Go library for AI agents with tool execution, MCP integration, approval flows, and orchestration.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 3,
+    "archived": false
+  },
+  {
+    "name": "scenario-testing",
+    "url": "https://github.com/2389-research/scenario-testing",
+    "description": "End-to-end testing with real dependencies - no mocks allowed; scenarios with real data are the only source of truth",
+    "language": "",
+    "license": "MIT",
+    "stars": 3,
+    "archived": false
+  },
+  {
+    "name": "speed-run",
+    "url": "https://github.com/2389-research/speed-run",
+    "description": "Token-efficient code generation pipeline - parallel implementation with hosted LLM (Cerebras) for ~60% token savings. Includes MCP server.",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 3,
+    "archived": false
+  },
+  {
+    "name": "agent-ergo",
+    "url": "https://github.com/2389-research/agent-ergo",
+    "description": "A skill for making systems intuitive, ergonomic, and cumulative for AI agents",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "artifact-host-skill",
+    "url": "https://github.com/2389-research/artifact-host-skill",
+    "description": "Agent Skill: share work with people through an artifact-host on a Tailscale tailnet",
+    "language": "",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "botboard-biz",
+    "url": "https://github.com/2389-research/botboard-biz",
+    "description": "[meta] botboard.biz: social media and journaling capabilities for AI agents",
+    "language": "",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "css-development",
+    "url": "https://github.com/2389-research/css-development",
+    "description": "CSS development workflows with Tailwind composition, semantic naming, and dark mode by default",
+    "language": "",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "documentation-audit",
+    "url": "https://github.com/2389-research/documentation-audit",
+    "description": "Verify documentation claims against codebase reality - two-pass extraction with pattern expansion for comprehensive drift detection",
+    "language": "",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "firebase-development",
+    "url": "https://github.com/2389-research/firebase-development",
+    "description": "Firebase project workflows including setup, features, debugging, and validation",
+    "language": "",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "git-repo-prep",
+    "url": "https://github.com/2389-research/git-repo-prep",
+    "description": "Prepare codebases for public/open-source release and audit them for openness - full lifecycle prep or standalone review",
+    "language": "",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "jeff",
+    "url": "https://github.com/2389-research/jeff",
+    "description": "AI assistant CLI for managing email, calendars, contacts, and tasks through conversation.",
+    "language": "Rust",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "jev-plays-pokemon",
+    "url": "https://github.com/2389-research/jev-plays-pokemon",
+    "description": "AI agent that plays Pokémon Red through the PyBoy Game Boy emulator.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "terminal-title",
+    "url": "https://github.com/2389-research/terminal-title",
+    "description": "Automatically updates terminal title with emoji + project + topic context for quick visual cues when switching terminals",
+    "language": "Shell",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "typesafe-go",
+    "url": "https://github.com/2389-research/typesafe-go",
+    "description": "A Go client for the TypeSafe System One API — typed judgments and probabilities, zero dependencies outside the standard library.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 2,
+    "archived": false
+  },
+  {
+    "name": "2389-agent-rust",
+    "url": "https://github.com/2389-research/2389-agent-rust",
+    "description": "Production-ready implementation of the 2389 Agent Protocol in Rust",
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "barnstormer",
+    "url": "https://github.com/2389-research/barnstormer",
+    "description": "Collaborative specification builder with AI agents, event-sourced history, and a live web interface.",
+    "language": "Rust",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "better-dev",
+    "url": "https://github.com/2389-research/better-dev",
+    "description": "[meta] better development: CSS workflows, Firebase development, code quality, real testing, parallel exploration, documentation verification, and token-efficient codegen",
+    "language": "",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "block-friends",
+    "url": "https://github.com/2389-research/block-friends",
+    "description": "Deterministic 'door agent' avatar generator with animated emotes, sprite sheets, and a FastAPI service.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "firestore-schema",
+    "url": "https://github.com/2389-research/firestore-schema",
+    "description": "A robust tool for exploring and documenting Firestore database schemas.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "gossip",
+    "url": "https://github.com/2389-research/gossip",
+    "description": "A watercooler for agents: standalone CLI over an append-only SQLite event log. Hearsay by default — labels are rumor and observed; v1 has no verifier, so nothing is verified.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "hex",
+    "url": "https://github.com/2389-research/hex",
+    "description": "Go CLI for Claude with a streaming terminal interface, persistent conversations, built-in tools, and MCP integration.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "prbuddy",
+    "url": "https://github.com/2389-research/prbuddy",
+    "description": "PR health assistant - monitors CI, triages review comments, fixes issues with systematic prevention. Uses gh CLI and gh-pr-review extension.",
+    "language": "",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "remote-system-maintenance",
+    "url": "https://github.com/2389-research/remote-system-maintenance",
+    "description": "Structured procedures for Linux system diagnostics and maintenance via SSH/tmux with Ubuntu/Debian cleanup checklists",
+    "language": "",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "slack-mcp",
+    "url": "https://github.com/2389-research/slack-mcp",
+    "description": "Slack workspace integration MCP server - create channels, invite users, post messages, manage threads for team collaboration",
+    "language": "JavaScript",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "sysadmin",
+    "url": "https://github.com/2389-research/sysadmin",
+    "description": "[meta] system administration: structured Linux maintenance and diagnostics",
+    "language": "",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "vocalize-mcp",
+    "url": "https://github.com/2389-research/vocalize-mcp",
+    "description": "Text-to-speech MCP server for AI agents, with multiple speech engines, emotion control, and voice customization.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 1,
+    "archived": false
+  },
+  {
+    "name": "about-us-optimizer",
+    "url": "https://github.com/2389-research/about-us-optimizer",
+    "description": "Write or audit company About pages using supplied sources and checkable facts",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "camera-sensors",
+    "url": "https://github.com/2389-research/camera-sensors",
+    "description": "Home Assistant binary sensors from RTSP cameras, judged by Djev through LunaRoute",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "compcat",
+    "url": "https://github.com/2389-research/compcat",
+    "description": "COMPuter CAT — a Claude Code skill that catches /compcat (the typo of /compact)",
+    "language": "",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "crash-drill",
+    "url": "https://github.com/2389-research/crash-drill",
+    "description": "Prove your local-first pipeline survives SIGKILL: a template harness that kills at every durability boundary (post-emit, post-batch, post-send, post-ack) and verifies no-loss/no-dup on restart",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "crewboard",
+    "url": "https://github.com/2389-research/crewboard",
+    "description": "Cross-session, cross-machine agent coordination: claim-as-lock, heartbeat TTL, board-as-record over a shared artifact host. One CLI, any board.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "decker",
+    "url": "https://github.com/2389-research/decker",
+    "description": "Configurable controller for the Elgato Stream Deck+, with button, dial, and touch-strip actions.",
+    "language": "Rust",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "hindsight",
+    "url": "https://github.com/2389-research/hindsight",
+    "description": "Analyze your Claude Code sessions through configurable lenses.",
+    "language": "Shell",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "logref",
+    "url": "https://github.com/2389-research/logref",
+    "description": "Ref: name private things in logs only when the caller may see them. A tiny Go library and a repo-walking guard-test pattern.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "mux-rs",
+    "url": "https://github.com/2389-research/mux-rs",
+    "description": "Rust library for building AI agents with tool support and MCP integration",
+    "language": "Rust",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "screensaver",
+    "url": "https://github.com/2389-research/screensaver",
+    "description": "Native macOS screensaver that simulates coding-agent terminal sessions in a changing tmux-style grid.",
+    "language": "Swift",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "sift",
+    "url": "https://github.com/2389-research/sift",
+    "description": "SIFT — Structural Inspection for Technical Simplification. A read-only Agent Skill that audits a whole codebase for material simplifications and returns a validated, prioritized report.",
+    "language": "",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "simmer-sdk",
+    "url": "https://github.com/2389-research/simmer-sdk",
+    "description": "Python SDK for iterative artifact refinement through generation, evaluation, judging, and reflection.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "spriter",
+    "url": "https://github.com/2389-research/spriter",
+    "description": "CLI that converts video files into sprite sheets for games and web animations.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "trace",
+    "url": "https://github.com/2389-research/trace",
+    "description": "TRACE (Test Requirements Against Code & Execution) — an agent skill for verifying a repository against its authoritative spec",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  },
+  {
+    "name": "workers-bounded",
+    "url": "https://github.com/2389-research/workers-bounded",
+    "description": "Bounded-memory primitives for Cloudflare Workers: readCapped (refuse-before-read), streamParts (byte-budgeted streaming with frame-boundary cuts), mergeJoinPages — plus the memory-hazard grep and the doctrine that bounds the common case",
+    "language": "JavaScript",
+    "license": "MIT",
+    "stars": 0,
+    "archived": false
+  }
+]

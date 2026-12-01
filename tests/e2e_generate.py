@@ -11,6 +11,8 @@ from pathlib import Path
 from urllib.parse import unquote
 from urllib.request import Request, urlopen
 
+from spdx_license_list import LICENSES
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -22,6 +24,7 @@ class LiveProfileTests(unittest.TestCase):
             headers["Authorization"] = f"Bearer {token}"
         url = "https://api.github.com/orgs/2389-research/repos?type=public&per_page=100"
         names: set[str] = set()
+        catalog_names: set[str] = set()
         topic_members: dict[str, set[str]] = {}
         while url:
             with urlopen(Request(url, headers=headers), timeout=30) as response:
@@ -29,6 +32,11 @@ class LiveProfileTests(unittest.TestCase):
                     if repository["private"]:
                         continue
                     names.add(repository["name"])
+                    license = LICENSES.get(
+                        (repository["license"] or {}).get("spdx_id") or ""
+                    )
+                    if license and license.osi_approved and not repository["fork"]:
+                        catalog_names.add(repository["name"])
                     for topic in set(repository["topics"]):
                         topic_members.setdefault(topic, set()).add(repository["name"])
                 next_page = re.search(
@@ -42,6 +50,7 @@ class LiveProfileTests(unittest.TestCase):
                 [
                     sys.executable,
                     str(ROOT / "profile/generate.py"),
+                    "--catalog",
                     "--output",
                     str(output),
                 ],
@@ -52,6 +61,9 @@ class LiveProfileTests(unittest.TestCase):
             )
             self.assertEqual(result.returncode, 0, result.stderr)
             self.assertEqual(result.stderr, "")
+            cards = json.loads(output.with_name("catalog.json").read_text())
+            self.assertEqual({card["name"] for card in cards}, catalog_names)
+            self.assertEqual(len(cards), len(catalog_names))
             content = output.read_text()
             directory_section = content.split("<details>")[1]
             self.assertIn("| Name | Description | Topics |", directory_section)

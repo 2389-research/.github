@@ -18,6 +18,8 @@ from urllib.error import HTTPError
 from urllib.parse import quote, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
+from spdx_license_list import LICENSES
+
 API_URL = "https://api.github.com"
 FEED_URL = "https://2389.ai/research/writing/index.xml"
 DEFAULT_OUTPUT = Path(__file__).resolve().with_name("README.md")
@@ -42,6 +44,8 @@ class Repository:
     pushed: datetime | None
     stars: int
     topics: list[str]
+    license_id: str
+    language: str
 
 
 @dataclass(frozen=True)
@@ -117,9 +121,33 @@ def parse_repositories(records: list[dict[str, Any]]) -> list[Repository]:
                 else None,
                 stars,
                 topics,
+                (record.get("license") or {}).get("spdx_id") or "",
+                record.get("language") or "",
             )
         )
     return repositories
+
+
+def render_catalog(repositories: list[Repository]) -> str:
+    cards = []
+    for repo in sorted(
+        repositories, key=lambda r: (-r.stars, r.name.casefold(), r.name)
+    ):
+        license = LICENSES.get(repo.license_id)
+        if repo.fork or not license or not license.osi_approved:
+            continue
+        cards.append(
+            {
+                "name": repo.name,
+                "url": repo.url,
+                "description": repo.description,
+                "language": repo.language,
+                "license": repo.license_id,
+                "stars": repo.stars,
+                "archived": repo.archived,
+            }
+        )
+    return json.dumps(cards, ensure_ascii=False, indent=2) + "\n"
 
 
 def parse_releases(repository: str, records: list[dict[str, Any]]) -> list[Release]:
@@ -442,13 +470,21 @@ def write_profile(path: Path, content: str) -> bool:
 
 
 def refresh(
-    path: Path, *, api_url: str = API_URL, feed_url: str = FEED_URL, token: str = ""
+    path: Path,
+    *,
+    catalog: bool = False,
+    api_url: str = API_URL,
+    feed_url: str = FEED_URL,
+    token: str = "",
 ) -> bool:
+    if catalog and path.resolve() == path.with_name("catalog.json").resolve():
+        raise ValueError("The profile and catalog require separate files")
     repositories, releases, posts = collect(
         api_url=api_url, feed_url=feed_url, token=token
     )
     topics = topic_groups(repositories)
     profile = render_profile(repositories, releases, posts, topics=topics)
+    catalog_json = render_catalog(repositories) if catalog else None
     topic_directory = path.parent / "topics"
     artifacts = {
         topic_directory / topic_filename(topic): render_topic(topic, members)
@@ -484,6 +520,8 @@ def refresh(
     path.parent.mkdir(parents=True, exist_ok=True)
     topic_directory.mkdir(exist_ok=True)
     changed = write_profile(path, profile)
+    if catalog_json is not None:
+        changed = write_profile(path.with_name("catalog.json"), catalog_json) or changed
     for destination, content in artifacts.items():
         changed = write_profile(destination, content) or changed
     for existing in stale:
@@ -503,10 +541,16 @@ def main() -> int:
         help="Markdown output path; topic pages go in a sibling topics directory "
         "(default: profile/README.md beside this script)",
     )
+    parser.add_argument(
+        "--catalog",
+        action="store_true",
+        help="Write catalog.json beside the Markdown output",
+    )
     args = parser.parse_args()
     try:
         changed = refresh(
             args.output,
+            catalog=args.catalog,
             token=os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN", ""),
         )
     except (OSError, ValueError, ET.ParseError) as error:
