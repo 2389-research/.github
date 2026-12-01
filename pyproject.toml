@@ -1,10 +1,12 @@
 # ABOUTME: Defines the profile generator's Python environment and checks.
-# ABOUTME: Runtime uses the standard library; development tools are locked by uv.
+# ABOUTME: SPDX identifies open-source licenses; development tools are locked by uv.
 [project]
 name = "research-profile"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "spdx-license-list>=3.29.0",
+]
 
 [dependency-groups]
 dev = ["mypy", "ruff"]

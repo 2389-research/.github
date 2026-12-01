@@ -24,6 +24,8 @@ class WorkflowCommitTests(unittest.TestCase):
         self.profile = self.repo / "profile"
         self.profile.mkdir()
         (self.profile / "README.md").write_text("Profile\n")
+        (self.profile / "catalog.json").write_text("[]\n")
+        self.git("add", "profile/catalog.json")
         self.topics = self.profile / "topics"
         self.topics.mkdir()
         self.git("add", "profile/README.md")
@@ -31,7 +33,9 @@ class WorkflowCommitTests(unittest.TestCase):
         self.git("push", "-u", "origin", "main")
         workflow = (ROOT / ".github/workflows/update-profile.yml").read_text()
         self.script = textwrap.dedent(
-            workflow.split("      - name: Commit changed content\n        run: |\n")[1]
+            workflow.split("      - name: Commit changed content\n        run: |\n")[
+                1
+            ].split("\n      - name:")[0]
         )
 
     def git(self, *args: str) -> str:

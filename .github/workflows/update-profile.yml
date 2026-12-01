@@ -4,7 +4,7 @@ name: Update profile
 
 on:
   schedule:
-    - cron: '23 11 * * *'
+    - cron: '23 8 * * *'
   workflow_dispatch:
 
 permissions:
@@ -33,10 +33,10 @@ jobs:
       - name: Refresh profile
         env:
           GH_TOKEN: ${{ github.token }}
-        run: uv run --locked python profile/generate.py
+        run: uv run --locked python profile/generate.py --catalog
       - name: Commit changed content
         run: |
-          git add -- profile/README.md profile/topics/
+          git add -- profile/README.md profile/topics/ profile/catalog.json
           if git diff --cached --quiet; then
             echo 'Profile and topic pages are unchanged.'
             exit 0
@@ -45,3 +45,9 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'chore: refresh organization profile'
           git push
+      - name: Trigger the 2389.dev Pages build
+        env:
+          DEPLOY_HOOK: ${{ secrets.CATALOG_PAGES_DEPLOY_HOOK }}
+        run: |
+          test -n "$DEPLOY_HOOK"
+          curl --silent --show-error --fail --output /dev/null --request POST "$DEPLOY_HOOK"

@@ -548,6 +548,48 @@ class HttpTests(unittest.TestCase):
                 )
             self.assertEqual(path.read_text(), "last good profile\n")
 
+    def test_custom_profile_keeps_unrelated_sibling_catalog(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "preview.md"
+            snapshot = path.with_name("catalog.json")
+            snapshot.write_text("unrelated")
+            self.refresh_fixture(path)
+            with self.assertRaisesRegex(ValueError, "separate files"):
+                generate.refresh(snapshot, catalog=True)
+            self.assertEqual(snapshot.read_text(), "unrelated")
+
+    def test_catalog_reuses_pages_and_lists_only_licensed_org_projects(self) -> None:
+        licensed = {"spdx_id": "MIT"}
+        self.respond(
+            "/orgs/2389-research/repos?type=public&per_page=100",
+            [repo("alpha", license=licensed, language="Go"), repo("unlicensed")],
+            Link=f'<{self.base}/page2>; rel="next"',
+        )
+        self.respond(
+            "/page2",
+            [
+                repo("archive", license=licensed, archived=True, stargazers_count=3),
+                repo("fork", fork=True, license=licensed),
+                repo("secret", private=True, license=licensed),
+                repo("restricted", license={"spdx_id": "CC-BY-NC-4.0"}),
+            ],
+        )
+        for name in ["unlicensed", "archive", "fork", "restricted"]:
+            self.respond(f"/repos/2389-research/{name}/releases?per_page=100", [])
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "README.md"
+            generate.refresh(
+                path, catalog=True, api_url=self.base, feed_url=f"{self.base}/feed"
+            )
+            snapshot = path.with_name("catalog.json")
+            self.assertTrue(snapshot.exists(), "missing public catalog snapshot")
+            cards = json.loads(snapshot.read_text())
+        self.assertEqual([c["name"] for c in cards], ["archive", "alpha"])
+        self.assertTrue(cards[0]["archived"])
+        self.assertEqual(cards[1]["language"], "Go")
+        self.assertEqual(cards[1]["license"], "MIT")
+        self.assertEqual(len(self.requests), 8)
+
     def test_refresh_renders_star_counts_from_every_repository_page(self) -> None:
         self.respond(
             "/orgs/2389-research/repos?type=public&per_page=100",

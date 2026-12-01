@@ -35,7 +35,7 @@ generator. There is no hand-maintained second repository list.
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and
 [actionlint](https://github.com/rhysd/actionlint/blob/main/docs/install.md).
-The project uses Python 3.12 or newer, no runtime packages, and locked Ruff/mypy
+The project uses Python 3.12 or newer, a locked SPDX license list, and locked Ruff/mypy
 development tools.
 
 ```sh
@@ -70,11 +70,11 @@ tests use real APIs and a temporary output directory.
 
 ## Daily updates
 
-[Update profile](.github/workflows/update-profile.yml) runs daily at **11:23 UTC**
+[Update profile](.github/workflows/update-profile.yml) runs daily at **08:23 UTC**
 and supports **Run workflow** in GitHub Actions. It uses the built-in
-`GITHUB_TOKEN`; no personal token or extra repository secret is needed.
+`GITHUB_TOKEN`; the profile fetch needs no personal token.
 It runs generator tests, fetches the sources, and commits changed `profile/README.md`
-and generated `profile/topics` pages, including additions and removals. Identical
+the catalog snapshot, and generated `profile/topics` pages, including additions and removals. Identical
 data leaves every file untouched and produces no commit. Fetch or parsing failures
 fail the job and leave the previous profile and topic pages intact. All content is
 rendered before writes; each changed file is replaced atomically.
@@ -92,3 +92,15 @@ if that happens, re-enable this workflow from Actions. These are
 [Check](.github/workflows/check.yml) runs offline verification on pushes and
 pull requests. The [implementation plan](docs/superpowers/plans/2026-10-04-profile.md)
 records scope and validation; [gotchas.md](gotchas.md) records source decisions.
+
+## Open-source catalog
+
+The nightly refresh passes `--catalog` and writes `profile/catalog.json` beside the Markdown profile.
+It includes public, non-fork projects whose GitHub SPDX identifier is OSI-approved.
+Archived projects retain their label. Cards sort by stars, then by name.
+
+After publication, the workflow calls the Cloudflare Pages production deploy hook
+stored in the repository secret `CATALOG_PAGES_DEPLOY_HOOK`.
+It triggers a build even when the snapshot is unchanged.
+The Hugo site at 2389.dev downloads this JSON and renders the cards.
+Change project metadata on GitHub to update both listings.
