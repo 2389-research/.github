@@ -45,9 +45,3 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'chore: refresh organization profile'
           git push
-      - name: Trigger the 2389.dev Pages build
-        env:
-          DEPLOY_HOOK: ${{ secrets.CATALOG_PAGES_DEPLOY_HOOK }}
-        run: |
-          test -n "$DEPLOY_HOOK"
-          curl --silent --show-error --fail --output /dev/null --request POST "$DEPLOY_HOOK"

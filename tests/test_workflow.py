@@ -33,9 +33,7 @@ class WorkflowCommitTests(unittest.TestCase):
         self.git("push", "-u", "origin", "main")
         workflow = (ROOT / ".github/workflows/update-profile.yml").read_text()
         self.script = textwrap.dedent(
-            workflow.split("      - name: Commit changed content\n        run: |\n")[
-                1
-            ].split("\n      - name:")[0]
+            workflow.split("      - name: Commit changed content\n        run: |\n")[1]
         )
 
     def git(self, *args: str) -> str:

@@ -73,7 +73,7 @@ tests use real APIs and a temporary output directory.
 [Update profile](.github/workflows/update-profile.yml) runs daily at **08:23 UTC**
 and supports **Run workflow** in GitHub Actions. It uses the built-in
 `GITHUB_TOKEN`; the profile fetch needs no personal token.
-It runs generator tests, fetches the sources, and commits changed `profile/README.md`
+It runs generator tests, fetches the sources, and commits changed `profile/README.md`,
 the catalog snapshot, and generated `profile/topics` pages, including additions and removals. Identical
 data leaves every file untouched and produces no commit. Fetch or parsing failures
 fail the job and leave the previous profile and topic pages intact. All content is
@@ -99,8 +99,6 @@ The nightly refresh passes `--catalog` and writes `profile/catalog.json` beside 
 It includes public, non-fork projects whose GitHub SPDX identifier is OSI-approved.
 Archived projects retain their label. Cards sort by stars, then by name.
 
-After publication, the workflow calls the Cloudflare Pages production deploy hook
-stored in the repository secret `CATALOG_PAGES_DEPLOY_HOOK`.
-It triggers a build even when the snapshot is unchanged.
-The Hugo site at 2389.dev downloads this JSON and renders the cards.
+The private Hugo site reads this public snapshot during its nightly Cloudflare Pages build.
+Its existing activity workflow triggers that build through Git at 09:23 UTC.
 Change project metadata on GitHub to update both listings.
