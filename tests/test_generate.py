@@ -548,6 +548,37 @@ class HttpTests(unittest.TestCase):
                 )
             self.assertEqual(path.read_text(), "last good profile\n")
 
+    def test_catalog_uses_newest_publication_then_name(self) -> None:
+        names = ["unreleased", "Beta", "alpha", "newest", "no-tags"]
+        repos = generate.parse_repositories(
+            [
+                repo(name, license={"spdx_id": "MIT"}, stargazers_count=99 - index)
+                for index, name in enumerate(names)
+            ]
+        )
+        releases = []
+        for name in ["Beta", "alpha", "newest"]:
+            releases.extend(generate.parse_releases(name, [release("1.0")]))
+        releases.extend(
+            generate.parse_releases(
+                "newest",
+                [
+                    release(
+                        "2.0-rc", published_at="2026-01-01T00:01:00Z", prerelease=True
+                    ),
+                    release("draft", published_at="2027-10-01T00:01:00Z", draft=True),
+                ],
+            )
+        )
+        cards = json.loads(generate.render_catalog(repos, releases))
+        self.assertEqual(
+            [card["name"] for card in cards],
+            ["newest", "alpha", "Beta", "no-tags", "unreleased"],
+        )
+        self.assertEqual(cards[0]["latest_release"]["tag"], "2.0-rc")
+        self.assertTrue(cards[0]["latest_release"]["prerelease"])
+        self.assertIsNone(cards[-1]["latest_release"])
+
     def test_custom_profile_keeps_unrelated_sibling_catalog(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "preview.md"
@@ -584,10 +615,11 @@ class HttpTests(unittest.TestCase):
             snapshot = path.with_name("catalog.json")
             self.assertTrue(snapshot.exists(), "missing public catalog snapshot")
             cards = json.loads(snapshot.read_text())
-        self.assertEqual([c["name"] for c in cards], ["archive", "alpha"])
-        self.assertTrue(cards[0]["archived"])
-        self.assertEqual(cards[1]["language"], "Go")
-        self.assertEqual(cards[1]["license"], "MIT")
+        self.assertEqual([c["name"] for c in cards], ["alpha", "archive"])
+        self.assertTrue(cards[1]["archived"])
+        self.assertEqual(cards[0]["language"], "Go")
+        self.assertEqual(cards[0]["license"], "MIT")
+        self.assertIsNone(cards[1]["latest_release"])
         self.assertEqual(len(self.requests), 8)
 
     def test_refresh_renders_star_counts_from_every_repository_page(self) -> None:

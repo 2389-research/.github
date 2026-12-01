@@ -97,7 +97,8 @@ records scope and validation; [gotchas.md](gotchas.md) records source decisions.
 
 The nightly refresh passes `--catalog` and writes `profile/catalog.json` beside the Markdown profile.
 It includes public, non-fork projects whose GitHub SPDX identifier is OSI-approved.
-Archived projects retain their label. Cards sort by stars, then by name.
+Archived projects retain their label. Cards sort by the newest published GitHub Release, including prereleases.
+Ties and projects without a release sort alphabetically. Unreleased projects appear last.
 
 After publication, the workflow calls the Cloudflare Pages production deploy hook
 stored in the repository secret `CATALOG_PAGES_DEPLOY_HOOK`.

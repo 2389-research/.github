@@ -128,11 +128,30 @@ def parse_repositories(records: list[dict[str, Any]]) -> list[Repository]:
     return repositories
 
 
-def render_catalog(repositories: list[Repository]) -> str:
-    cards = []
-    for repo in sorted(
-        repositories, key=lambda r: (-r.stars, r.name.casefold(), r.name)
+def latest_releases(releases: list[Release]) -> dict[str, Release]:
+    latest: dict[str, Release] = {}
+    for release in sorted(
+        releases,
+        key=lambda r: (-r.published.timestamp(), r.repository.casefold(), r.tag, r.url),
     ):
+        latest.setdefault(release.repository, release)
+    return latest
+
+
+def render_catalog(repositories: list[Repository], releases: list[Release]) -> str:
+    latest = latest_releases(releases)
+
+    def release_order(repo: Repository) -> tuple[float, str, str]:
+        release = latest.get(repo.name)
+        return (
+            -release.published.timestamp() if release else float("inf"),
+            repo.name.casefold(),
+            repo.name,
+        )
+
+    cards = []
+    for repo in sorted(repositories, key=release_order):
+        release = latest.get(repo.name)
         license = LICENSES.get(repo.license_id)
         if repo.fork or not license or not license.osi_approved:
             continue
@@ -145,6 +164,13 @@ def render_catalog(repositories: list[Repository]) -> str:
                 "license": repo.license_id,
                 "stars": repo.stars,
                 "archived": repo.archived,
+                "latest_release": {
+                    "published": release.published.isoformat(),
+                    "tag": release.tag,
+                    "prerelease": release.prerelease,
+                }
+                if release
+                else None,
             }
         )
     return json.dumps(cards, ensure_ascii=False, indent=2) + "\n"
@@ -366,15 +392,7 @@ def render_profile(
     if not active:
         lines.append("No recent public repository activity.")
     lines.extend(["", "## Latest releases", ""])
-    ordered_releases = sorted(
-        releases,
-        key=lambda r: (-r.published.timestamp(), r.repository.casefold(), r.tag, r.url),
-    )
-    released_projects: set[str] = set()
-    for release in ordered_releases:
-        if release.repository in released_projects:
-            continue
-        released_projects.add(release.repository)
+    for release in list(latest_releases(releases).values())[:10]:
         title = f"{release.repository}: {release.tag}"
         if release.title != release.tag:
             title += f" — {release.title}"
@@ -383,8 +401,6 @@ def render_profile(
         lines.append(
             f"- [{title}]({release.url}) — {release.published:%Y-%m-%d}{label}"
         )
-        if len(released_projects) == 10:
-            break
     if not releases:
         lines.append("No published releases yet.")
     lines.extend(["", "## Latest research", ""])
@@ -484,7 +500,7 @@ def refresh(
     )
     topics = topic_groups(repositories)
     profile = render_profile(repositories, releases, posts, topics=topics)
-    catalog_json = render_catalog(repositories) if catalog else None
+    catalog_json = render_catalog(repositories, releases) if catalog else None
     topic_directory = path.parent / "topics"
     artifacts = {
         topic_directory / topic_filename(topic): render_topic(topic, members)
