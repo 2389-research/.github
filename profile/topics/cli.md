@@ -2,7 +2,7 @@
 
 # cli
 
-13 public repositories
+14 public repositories
 
 [Back to 2389 Research](https://github.com/2389-research)
 
@@ -17,6 +17,7 @@
 | [hex](https://github.com/2389-research/hex) | Go CLI for Claude with a streaming terminal interface, persistent conversations, built\-in tools, and MCP integration\. | 1 |
 | [ccut](https://github.com/2389-research/ccut) | A tiny CLI that shows your Claude Code API usage right in the terminal\. Drop it in your shell prompt or status bar to keep an eye on rate limits\. | 0 |
 | [charm](https://github.com/2389-research/charm) (fork) | Backend tools for terminal apps, with encrypted cloud\-synced storage, user files, and accounts; a fork of Charmbracelet Charm\. | 0 |
+| [crewboard](https://github.com/2389-research/crewboard) | Cross\-session, cross\-machine agent coordination: claim\-as\-lock, heartbeat TTL, board\-as\-record over a shared artifact host\. One CLI, any board\. | 0 |
 | [judgement](https://github.com/2389-research/judgement) | A Go CLI for TypeSafe Jev judgments, with JSON input/output and optional caching | 0 |
 | [pact](https://github.com/2389-research/pact) | Local signed event ledger CLI with Ed25519 identities, verification, checkpoints, and a queryable SQLite index\. | 0 |
 | [spriter](https://github.com/2389-research/spriter) | CLI that converts video files into sprite sheets for games and web animations\. | 0 |

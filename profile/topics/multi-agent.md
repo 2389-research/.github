@@ -2,7 +2,7 @@
 
 # multi\-agent
 
-5 public repositories
+6 public repositories
 
 [Back to 2389 Research](https://github.com/2389-research)
 
@@ -12,4 +12,5 @@
 | [deliberation](https://github.com/2389-research/deliberation) | Decision\-making through deliberation \- seeking unity through discernment rather than consensus through debate | 9 |
 | [building\-multiagent\-systems](https://github.com/2389-research/building-multiagent-systems) | Architecture patterns for multi\-agent systems with orchestrators, sub\-agents, and tool coordination | 8 |
 | [jam](https://github.com/2389-research/jam) | Claude Code plugin that explores, builds, and reviews competing approaches with parallel agents, then combines their strongest ideas\. | 3 |
+| [crewboard](https://github.com/2389-research/crewboard) | Cross\-session, cross\-machine agent coordination: claim\-as\-lock, heartbeat TTL, board\-as\-record over a shared artifact host\. One CLI, any board\. | 0 |
 | [shell\-scenario\-panel](https://github.com/2389-research/shell-scenario-panel) (fork) | Claude Code\-powered Shell scenario planning system with multi\-specialist consultation | 0 |
