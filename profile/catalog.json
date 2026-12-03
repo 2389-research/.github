@@ -1,5 +1,19 @@
 [
   {
+    "name": "MermaidKit",
+    "url": "https://github.com/2389-research/MermaidKit",
+    "description": "Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core. No JavaScript, no WebView, zero dependencies.",
+    "language": "Swift",
+    "license": "MIT",
+    "stars": 18,
+    "archived": false,
+    "latest_release": {
+      "published": "2026-12-02T23:34:35+00:00",
+      "tag": "v2.12.0",
+      "prerelease": false
+    }
+  },
+  {
     "name": "mcp-socialmedia",
     "url": "https://github.com/2389-research/mcp-socialmedia",
     "description": "MCP server that lets AI agents read and create posts, replies, and team-based discussions.",
@@ -24,20 +38,6 @@
     "latest_release": {
       "published": "2026-11-05T22:35:10+00:00",
       "tag": "v0.4.0",
-      "prerelease": false
-    }
-  },
-  {
-    "name": "MermaidKit",
-    "url": "https://github.com/2389-research/MermaidKit",
-    "description": "Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core. No JavaScript, no WebView, zero dependencies.",
-    "language": "Swift",
-    "license": "MIT",
-    "stars": 18,
-    "archived": false,
-    "latest_release": {
-      "published": "2026-10-30T20:08:28+00:00",
-      "tag": "v2.10.2",
       "prerelease": false
     }
   },

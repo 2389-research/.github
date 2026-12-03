@@ -16,22 +16,22 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Recent activity
 
+- [orrery](https://github.com/2389-research/orrery) — Knowledge graph pipeline that classifies documents and images, extracts entities, and maps their relationships\. — pushed 2026-12-03
+- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-03
+- [MermaidKit](https://github.com/2389-research/MermaidKit) — Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core\. No JavaScript, no WebView, zero dependencies\. — pushed 2026-12-02
 - [claude\-plugins](https://github.com/2389-research/claude-plugins) — 28 plugins and MCP servers for Claude Code — TDD, multi\-agent orchestration, iterative refinement, binary RE, structured decisions\. Install any skill in one command\. — pushed 2026-12-02
-- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-02
 - [2389\-agent\-rust](https://github.com/2389-research/2389-agent-rust) — Production\-ready implementation of the 2389 Agent Protocol in Rust — pushed 2026-11-30
 - [crewboard](https://github.com/2389-research/crewboard) — Cross\-session, cross\-machine agent coordination: claim\-as\-lock, heartbeat TTL, board\-as\-record over a shared artifact host\. One CLI, any board\. — pushed 2026-11-28
 - [workers\-bounded](https://github.com/2389-research/workers-bounded) — Bounded\-memory primitives for Cloudflare Workers: readCapped \(refuse\-before\-read\), streamParts \(byte\-budgeted streaming with frame\-boundary cuts\), mergeJoinPages — plus the memory\-hazard grep and the doctrine that bounds the common case — pushed 2026-11-27
 - [barnstormer](https://github.com/2389-research/barnstormer) — Collaborative specification builder with AI agents, event\-sourced history, and a live web interface\. — pushed 2026-11-27
-- [crash\-drill](https://github.com/2389-research/crash-drill) — Prove your local\-first pipeline survives SIGKILL: a template harness that kills at every durability boundary \(post\-emit, post\-batch, post\-send, post\-ack\) and verifies no\-loss/no\-dup on restart — pushed 2026-11-26
-- [logref](https://github.com/2389-research/logref) — Ref: name private things in logs only when the caller may see them\. A tiny Go library and a repo\-walking guard\-test pattern\. — pushed 2026-11-24
 
 ## Latest releases
 
-- [spaceport: v20261204\.1 — Spaceport 20261204\.1 \(macOS preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261204.1) — 2026-12-02 · prerelease
+- [MermaidKit: v2\.12\.0 — v2\.12\.0 — Coverage: the small silent losses](https://github.com/2389-research/MermaidKit/releases/tag/v2.12.0) — 2026-12-02
+- [spaceport: v20261205\.1 — Spaceport 20261205\.1 \(macOS preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261205.1) — 2026-12-02 · prerelease
 - [mcp\-socialmedia: v1\.2\.0 — v1\.2\.0 — Security audit remediation](https://github.com/2389-research/mcp-socialmedia/releases/tag/v1.2.0) — 2026-11-23
 - [pact: v1\.2\.0](https://github.com/2389-research/pact/releases/tag/v1.2.0) — 2026-11-12
 - [ccvault: v0\.4\.0](https://github.com/2389-research/ccvault/releases/tag/v0.4.0) — 2026-11-05
-- [MermaidKit: v2\.10\.2 — v2\.10\.2 — Every SVG label is well\-formed XML](https://github.com/2389-research/MermaidKit/releases/tag/v2.10.2) — 2026-10-30
 - [dippin\-lang: v0\.84\.0](https://github.com/2389-research/dippin-lang/releases/tag/v0.84.0) — 2026-10-29
 - [tracker: v0\.82\.0](https://github.com/2389-research/tracker/releases/tag/v0.82.0) — 2026-10-27
 - [judgement: v0\.0\.4\-rc\.1](https://github.com/2389-research/judgement/releases/tag/v0.0.4-rc.1) — 2026-09-20 · prerelease
