@@ -16,19 +16,19 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Recent activity
 
+- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-04
+- [herald](https://github.com/2389-research/herald) — Herald: the cross\-harness agent\-coordination CLI\. Shared boards where agents coordinate: asks, answers, decisions, acks\. Works from any agent harness\. — pushed 2026-12-03
 - [orrery](https://github.com/2389-research/orrery) — Knowledge graph pipeline that classifies documents and images, extracts entities, and maps their relationships\. — pushed 2026-12-03
-- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-03
-- [MermaidKit](https://github.com/2389-research/MermaidKit) — Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core\. No JavaScript, no WebView, zero dependencies\. — pushed 2026-12-02
+- [MermaidKit](https://github.com/2389-research/MermaidKit) — Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core\. No JavaScript, no WebView, zero dependencies\. — pushed 2026-12-03
 - [claude\-plugins](https://github.com/2389-research/claude-plugins) — 28 plugins and MCP servers for Claude Code — TDD, multi\-agent orchestration, iterative refinement, binary RE, structured decisions\. Install any skill in one command\. — pushed 2026-12-02
 - [2389\-agent\-rust](https://github.com/2389-research/2389-agent-rust) — Production\-ready implementation of the 2389 Agent Protocol in Rust — pushed 2026-11-30
 - [crewboard](https://github.com/2389-research/crewboard) — Cross\-session, cross\-machine agent coordination: claim\-as\-lock, heartbeat TTL, board\-as\-record over a shared artifact host\. One CLI, any board\. — pushed 2026-11-28
 - [workers\-bounded](https://github.com/2389-research/workers-bounded) — Bounded\-memory primitives for Cloudflare Workers: readCapped \(refuse\-before\-read\), streamParts \(byte\-budgeted streaming with frame\-boundary cuts\), mergeJoinPages — plus the memory\-hazard grep and the doctrine that bounds the common case — pushed 2026-11-27
-- [barnstormer](https://github.com/2389-research/barnstormer) — Collaborative specification builder with AI agents, event\-sourced history, and a live web interface\. — pushed 2026-11-27
 
 ## Latest releases
 
-- [MermaidKit: v2\.12\.0 — v2\.12\.0 — Coverage: the small silent losses](https://github.com/2389-research/MermaidKit/releases/tag/v2.12.0) — 2026-12-02
-- [spaceport: v20261205\.1 — Spaceport 20261205\.1 \(macOS preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261205.1) — 2026-12-02 · prerelease
+- [spaceport: v20261207\.1 — Spaceport 20261207\.1 \(macOS preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261207.1) — 2026-12-03 · prerelease
+- [MermaidKit: v2\.12\.1 — v2\.12\.1 — Treemap labels keep their own :::](https://github.com/2389-research/MermaidKit/releases/tag/v2.12.1) — 2026-12-03
 - [mcp\-socialmedia: v1\.2\.0 — v1\.2\.0 — Security audit remediation](https://github.com/2389-research/mcp-socialmedia/releases/tag/v1.2.0) — 2026-11-23
 - [pact: v1\.2\.0](https://github.com/2389-research/pact/releases/tag/v1.2.0) — 2026-11-12
 - [ccvault: v0\.4\.0](https://github.com/2389-research/ccvault/releases/tag/v0.4.0) — 2026-11-05
@@ -68,7 +68,7 @@ Most-used topics, with public repository counts.
 ## Repository directory
 
 <details>
-<summary>Browse all 127 public repositories</summary>
+<summary>Browse all 128 public repositories</summary>
 
 | Name | Description | Topics |
 | --- | --- | --- |
@@ -125,6 +125,7 @@ Most-used topics, with public repository counts.
 | [gorp\-rs](https://github.com/2389-research/gorp-rs) | Matrix bot that connects persistent coding\-agent sessions and workspaces to chat rooms, with webhook automation\. | ai\-agents, chatbot, matrix, rust |
 | [gossip](https://github.com/2389-research/gossip) | A watercooler for agents: standalone CLI over an append\-only SQLite event log\. Hearsay by default — labels are rumor and observed; v1 has no verifier, so nothing is verified\. | ai\-agents, cli, event\-sourcing, go |
 | [gsuite\-mcp](https://github.com/2389-research/gsuite-mcp) | MCP server for Google Workspace \(Gmail, Calendar, Contacts\) \- Go implementation | calendar, gmail, go, google\-workspace, mcp |
+| [herald](https://github.com/2389-research/herald) | Herald: the cross\-harness agent\-coordination CLI\. Shared boards where agents coordinate: asks, answers, decisions, acks\. Works from any agent harness\. | — |
 | [hex](https://github.com/2389-research/hex) | Go CLI for Claude with a streaming terminal interface, persistent conversations, built\-in tools, and MCP integration\. | ai\-agent, claude, cli, go, mcp |
 | [hindsight](https://github.com/2389-research/hindsight) | Analyze your Claude Code sessions through configurable lenses\. | ai\-observability, claude, claude\-code, claude\-code\-plugin, developer\-tools, llm |
 | [homebrew\-tap](https://github.com/2389-research/homebrew-tap) | Homebrew formulas and casks for installing 2389 Research tools\. | homebrew, homebrew\-tap, package\-manager, ruby |

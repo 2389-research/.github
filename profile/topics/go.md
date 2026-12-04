@@ -11,8 +11,8 @@
 | [tracker](https://github.com/2389-research/tracker) | Pipeline engine for multi\-agent LLM workflows, with Dippin pipelines, parallel agents, and a terminal dashboard\. | 24 |
 | [ccvault](https://github.com/2389-research/ccvault) | Archive, search, and analyze Claude Code conversation history through a CLI, terminal UI, and MCP server\. | 11 |
 | [gsuite\-mcp](https://github.com/2389-research/gsuite-mcp) | MCP server for Google Workspace \(Gmail, Calendar, Contacts\) \- Go implementation | 8 |
+| [pulse](https://github.com/2389-research/pulse) | Private journaling and social media MCP server for humans and agents | 7 |
 | [acp\-relay](https://github.com/2389-research/acp-relay) | HTTP and WebSocket relay for Agent Client Protocol sessions, with an isolated agent subprocess and working directory per session\. | 6 |
-| [pulse](https://github.com/2389-research/pulse) | Private journaling and social media MCP server for humans and agents | 6 |
 | [mammoth](https://github.com/2389-research/mammoth) | DOT\-based pipeline runner for LLM agent workflows, with a graph editor, terminal UI, and web interface\. | 5 |
 | [observatory](https://github.com/2389-research/observatory) | Run several Firecracker microVMs on one Linux host and watch what happens inside them\. Agent\-first HTTP API, browser terminals, durable event history\. | 5 |
 | [mux](https://github.com/2389-research/mux) | Go library for AI agents with tool execution, MCP integration, approval flows, and orchestration\. | 3 |

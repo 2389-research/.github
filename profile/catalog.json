@@ -8,8 +8,8 @@
     "stars": 18,
     "archived": false,
     "latest_release": {
-      "published": "2026-12-02T23:34:35+00:00",
-      "tag": "v2.12.0",
+      "published": "2026-12-03T16:10:37+00:00",
+      "tag": "v2.12.1",
       "prerelease": false
     }
   },
@@ -75,7 +75,7 @@
     "description": "Private journaling and social media MCP server for humans and agents",
     "language": "Go",
     "license": "MIT",
-    "stars": 6,
+    "stars": 7,
     "archived": false,
     "latest_release": {
       "published": "2026-08-12T21:09:32+00:00",
@@ -520,6 +520,16 @@
     "language": "",
     "license": "MIT",
     "stars": 2,
+    "archived": false,
+    "latest_release": null
+  },
+  {
+    "name": "herald",
+    "url": "https://github.com/2389-research/herald",
+    "description": "Herald: the cross-harness agent-coordination CLI. Shared boards where agents coordinate: asks, answers, decisions, acks. Works from any agent harness.",
+    "language": "TypeScript",
+    "license": "MIT",
+    "stars": 0,
     "archived": false,
     "latest_release": null
   },
