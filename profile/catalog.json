@@ -103,7 +103,7 @@
     "description": "A native macOS WYSIWYG Markdown editor with an in-file review loop — suggestions, comments, and tracked changes as plain CriticMarkup bytes. Native LaTeX math (Vinculum) and diagrams (MermaidKit), zero JavaScript, byte-lossless, local-only.",
     "language": "Swift",
     "license": "MIT",
-    "stars": 13,
+    "stars": 14,
     "archived": false,
     "latest_release": {
       "published": "2026-07-22T16:27:34+00:00",
@@ -419,7 +419,7 @@
     "description": "28 plugins and MCP servers for Claude Code — TDD, multi-agent orchestration, iterative refinement, binary RE, structured decisions. Install any skill in one command.",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 109,
+    "stars": 110,
     "archived": false,
     "latest_release": null
   },
