@@ -16,18 +16,18 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Recent activity
 
+- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-10
+- [camera\-sensors](https://github.com/2389-research/camera-sensors) — Home Assistant binary sensors from RTSP cameras, judged by Djev through LunaRoute — pushed 2026-12-10
+- [git\-repo\-prep](https://github.com/2389-research/git-repo-prep) — Prepare codebases for public/open\-source release and audit them for openness \- full lifecycle prep or standalone review — pushed 2026-12-09
 - [claude\-plugins](https://github.com/2389-research/claude-plugins) — 28 plugins and MCP servers for Claude Code — TDD, multi\-agent orchestration, iterative refinement, binary RE, structured decisions\. Install any skill in one command\. — pushed 2026-12-09
-- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-09
 - [orrery](https://github.com/2389-research/orrery) — Knowledge graph pipeline that classifies documents and images, extracts entities, and maps their relationships\. — pushed 2026-12-08
 - [herald](https://github.com/2389-research/herald) — Herald: the cross\-harness agent\-coordination CLI\. Shared boards where agents coordinate: asks, answers, decisions, acks\. Works from any agent harness\. — pushed 2026-12-08
 - [smasher](https://github.com/2389-research/smasher) — Rust workflow engine that runs AI pipelines from DOT graphs, with tool\-using agents and a web dashboard\. — pushed 2026-12-07
 - [2389\-agent\-rust](https://github.com/2389-research/2389-agent-rust) — Production\-ready implementation of the 2389 Agent Protocol in Rust — pushed 2026-12-07
-- [camera\-sensors](https://github.com/2389-research/camera-sensors) — Home Assistant binary sensors from RTSP cameras, judged by Djev through LunaRoute — pushed 2026-12-06
-- [barnstormer](https://github.com/2389-research/barnstormer) — Collaborative specification builder with AI agents, event\-sourced history, and a live web interface\. — pushed 2026-12-04
 
 ## Latest releases
 
-- [spaceport: v20261209\.10 — Spaceport 20261209\.10 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261209.10) — 2026-12-09 · prerelease
+- [spaceport: v20261209\.11 — Spaceport 20261209\.11 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261209.11) — 2026-12-09 · prerelease
 - [MermaidKit: v2\.12\.1 — v2\.12\.1 — Treemap labels keep their own :::](https://github.com/2389-research/MermaidKit/releases/tag/v2.12.1) — 2026-12-03
 - [mcp\-socialmedia: v1\.2\.0 — v1\.2\.0 — Security audit remediation](https://github.com/2389-research/mcp-socialmedia/releases/tag/v1.2.0) — 2026-11-23
 - [pact: v1\.2\.0](https://github.com/2389-research/pact/releases/tag/v1.2.0) — 2026-11-12
