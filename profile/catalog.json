@@ -89,7 +89,7 @@
     "description": "Knowledge graph pipeline that classifies documents and images, extracts entities, and maps their relationships.",
     "language": "Python",
     "license": "MIT",
-    "stars": 14,
+    "stars": 15,
     "archived": false,
     "latest_release": {
       "published": "2026-08-10T23:41:30+00:00",

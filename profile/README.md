@@ -27,7 +27,7 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Latest releases
 
-- [spaceport: v20261209\.11 — Spaceport 20261209\.11 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261209.11) — 2026-12-09 · prerelease
+- [spaceport: v20261210\.1 — Spaceport 20261210\.1 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261210.1) — 2026-12-10 · prerelease
 - [MermaidKit: v2\.12\.1 — v2\.12\.1 — Treemap labels keep their own :::](https://github.com/2389-research/MermaidKit/releases/tag/v2.12.1) — 2026-12-03
 - [mcp\-socialmedia: v1\.2\.0 — v1\.2\.0 — Security audit remediation](https://github.com/2389-research/mcp-socialmedia/releases/tag/v1.2.0) — 2026-11-23
 - [pact: v1\.2\.0](https://github.com/2389-research/pact/releases/tag/v1.2.0) — 2026-11-12
@@ -57,7 +57,7 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 - [thrifty](https://github.com/2389-research/thrifty) — Tiered\-delegation task execution for Claude Code: strong model plans, cheap models execute in parallel, mid model verifies against acceptance criteria\. — 17 stars
 - [simmer](https://github.com/2389-research/simmer) — Iterative artifact refinement with investigation\-first judge board \- constructs problem\-specific judges that read the code, understand the problem, and propose evidence\-based improvements — 16 stars
 - [mcp\-socialmedia](https://github.com/2389-research/mcp-socialmedia) — MCP server that lets AI agents read and create posts, replies, and team\-based discussions\. — 15 stars
-- [Quoin](https://github.com/2389-research/Quoin) — A native macOS WYSIWYG Markdown editor with an in\-file review loop — suggestions, comments, and tracked changes as plain CriticMarkup bytes\. Native LaTeX math \(Vinculum\) and diagrams \(MermaidKit\), zero JavaScript, byte\-lossless, local\-only\. — 15 stars
+- [orrery](https://github.com/2389-research/orrery) — Knowledge graph pipeline that classifies documents and images, extracts entities, and maps their relationships\. — 15 stars
 
 ## Topics
 
