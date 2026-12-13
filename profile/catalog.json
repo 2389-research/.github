@@ -19,7 +19,7 @@
     "description": "MCP server that lets AI agents read and create posts, replies, and team-based discussions.",
     "language": "TypeScript",
     "license": "MIT",
-    "stars": 15,
+    "stars": 16,
     "archived": false,
     "latest_release": {
       "published": "2026-11-23T19:45:47+00:00",
