@@ -8,8 +8,8 @@
     "stars": 18,
     "archived": false,
     "latest_release": {
-      "published": "2026-12-03T16:10:37+00:00",
-      "tag": "v2.12.1",
+      "published": "2026-12-15T21:01:16+00:00",
+      "tag": "v2.13.0",
       "prerelease": false
     }
   },
@@ -271,7 +271,7 @@
     "description": "Production-ready implementation of the 2389 Agent Protocol in Rust",
     "language": "Rust",
     "license": "Apache-2.0",
-    "stars": 1,
+    "stars": 2,
     "archived": false,
     "latest_release": {
       "published": "2025-10-08T15:36:21+00:00",
@@ -349,7 +349,7 @@
     "description": "Agentic binary reverse engineering for ELF binaries on ARM64, ARMv7, x86_64 - hypothesis-driven analysis with radare2, Ghidra, GDB, QEMU",
     "language": "",
     "license": "MIT",
-    "stars": 23,
+    "stars": 24,
     "archived": false,
     "latest_release": null
   },
@@ -419,7 +419,7 @@
     "description": "28 plugins and MCP servers for Claude Code — TDD, multi-agent orchestration, iterative refinement, binary RE, structured decisions. Install any skill in one command.",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 111,
+    "stars": 112,
     "archived": false,
     "latest_release": null
   },
@@ -529,7 +529,7 @@
     "description": "Herald: the cross-harness agent-coordination CLI. Shared boards where agents coordinate: asks, answers, decisions, acks. Works from any agent harness.",
     "language": "TypeScript",
     "license": "MIT",
-    "stars": 0,
+    "stars": 1,
     "archived": false,
     "latest_release": null
   },
@@ -569,7 +569,7 @@
     "description": "Create high-converting, visually distinctive landing pages with Vibe Discovery process and anti-AI-slop principles",
     "language": "",
     "license": "MIT",
-    "stars": 47,
+    "stars": 48,
     "archived": false,
     "latest_release": null
   },
