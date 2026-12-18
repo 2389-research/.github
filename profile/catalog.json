@@ -103,7 +103,7 @@
     "description": "A native macOS WYSIWYG Markdown editor with an in-file review loop — suggestions, comments, and tracked changes as plain CriticMarkup bytes. Native LaTeX math (Vinculum) and diagrams (MermaidKit), zero JavaScript, byte-lossless, local-only.",
     "language": "Swift",
     "license": "MIT",
-    "stars": 15,
+    "stars": 16,
     "archived": false,
     "latest_release": {
       "published": "2026-07-22T16:27:34+00:00",
@@ -320,6 +320,16 @@
     "language": "Python",
     "license": "MIT",
     "stars": 2,
+    "archived": false,
+    "latest_release": null
+  },
+  {
+    "name": "agent-md-audit",
+    "url": "https://github.com/2389-research/agent-md-audit",
+    "description": "A skill that makes coding agents test a rule in AGENTS.md or CLAUDE.md before trusting it, with trial runners and results.",
+    "language": "Shell",
+    "license": "MIT",
+    "stars": 0,
     "archived": false,
     "latest_release": null
   },
@@ -809,7 +819,7 @@
     "description": "Xcode-free iOS development with xtool - build SwiftPM apps on Linux, Windows, and macOS without Xcode",
     "language": "",
     "license": "MIT",
-    "stars": 8,
+    "stars": 9,
     "archived": false,
     "latest_release": null
   }
