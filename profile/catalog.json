@@ -429,7 +429,7 @@
     "description": "28 plugins and MCP servers for Claude Code — TDD, multi-agent orchestration, iterative refinement, binary RE, structured decisions. Install any skill in one command.",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 112,
+    "stars": 111,
     "archived": false,
     "latest_release": null
   },
