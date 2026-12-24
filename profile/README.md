@@ -16,7 +16,7 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Recent activity
 
-- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-23
+- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-24
 - [claude\-plugins](https://github.com/2389-research/claude-plugins) — 28 plugins and MCP servers for Claude Code — TDD, multi\-agent orchestration, iterative refinement, binary RE, structured decisions\. Install any skill in one command\. — pushed 2026-12-23
 - [2389\-agent\-rust](https://github.com/2389-research/2389-agent-rust) — Production\-ready implementation of the 2389 Agent Protocol in Rust — pushed 2026-12-21
 - [agent\-md\-audit](https://github.com/2389-research/agent-md-audit) — A skill that makes coding agents test a rule in AGENTS\.md or CLAUDE\.md before trusting it, with trial runners and results\. — pushed 2026-12-17
@@ -27,7 +27,7 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Latest releases
 
-- [spaceport: v20261223\.1 — Spaceport 20261223\.1 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261223.1) — 2026-12-23 · prerelease
+- [spaceport: v20261224\.1 — Spaceport 20261224\.1 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261224.1) — 2026-12-24 · prerelease
 - [MermaidKit: v2\.13\.0 — v2\.13\.0 — Streaming previews for Mermaid diagrams](https://github.com/2389-research/MermaidKit/releases/tag/v2.13.0) — 2026-12-15
 - [mcp\-socialmedia: v1\.2\.0 — v1\.2\.0 — Security audit remediation](https://github.com/2389-research/mcp-socialmedia/releases/tag/v1.2.0) — 2026-11-23
 - [pact: v1\.2\.0](https://github.com/2389-research/pact/releases/tag/v1.2.0) — 2026-11-12
