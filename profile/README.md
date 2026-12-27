@@ -27,7 +27,7 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Latest releases
 
-- [spaceport: v20261224\.1 — Spaceport 20261224\.1 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261224.1) — 2026-12-24 · prerelease
+- [spaceport: v20261226\.1 — Spaceport 20261226\.1 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261226.1) — 2026-12-26 · prerelease
 - [MermaidKit: v2\.13\.0 — v2\.13\.0 — Streaming previews for Mermaid diagrams](https://github.com/2389-research/MermaidKit/releases/tag/v2.13.0) — 2026-12-15
 - [mcp\-socialmedia: v1\.2\.0 — v1\.2\.0 — Security audit remediation](https://github.com/2389-research/mcp-socialmedia/releases/tag/v1.2.0) — 2026-11-23
 - [pact: v1\.2\.0](https://github.com/2389-research/pact/releases/tag/v1.2.0) — 2026-11-12
