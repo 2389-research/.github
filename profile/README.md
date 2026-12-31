@@ -16,9 +16,9 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Recent activity
 
+- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-31
+- [tracker](https://github.com/2389-research/tracker) — Pipeline engine for multi\-agent LLM workflows, with Dippin pipelines, parallel agents, and a terminal dashboard\. — pushed 2026-12-31
 - [claude\-plugins](https://github.com/2389-research/claude-plugins) — 28 plugins and MCP servers for Claude Code — TDD, multi\-agent orchestration, iterative refinement, binary RE, structured decisions\. Install any skill in one command\. — pushed 2026-12-30
-- [spaceport](https://github.com/2389-research/spaceport) (fork) — Spaceport is a native workspace for terminals and AI agents, powered by Herdr and Herdr Core\. — pushed 2026-12-30
-- [tracker](https://github.com/2389-research/tracker) — Pipeline engine for multi\-agent LLM workflows, with Dippin pipelines, parallel agents, and a terminal dashboard\. — pushed 2026-12-30
 - [2389\-agent\-rust](https://github.com/2389-research/2389-agent-rust) — Production\-ready implementation of the 2389 Agent Protocol in Rust — pushed 2026-12-28
 - [agent\-md\-audit](https://github.com/2389-research/agent-md-audit) — A skill that makes coding agents test a rule in AGENTS\.md or CLAUDE\.md before trusting it, with trial runners and results\. — pushed 2026-12-17
 - [MermaidKit](https://github.com/2389-research/MermaidKit) — Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core\. No JavaScript, no WebView, zero dependencies\. — pushed 2026-12-15
@@ -27,13 +27,13 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 
 ## Latest releases
 
+- [tracker: v0\.83\.0](https://github.com/2389-research/tracker/releases/tag/v0.83.0) — 2026-12-30
 - [spaceport: v20261229\.1 — Spaceport 20261229\.1 \(preview\)](https://github.com/2389-research/spaceport/releases/tag/v20261229.1) — 2026-12-29 · prerelease
 - [MermaidKit: v2\.13\.0 — v2\.13\.0 — Streaming previews for Mermaid diagrams](https://github.com/2389-research/MermaidKit/releases/tag/v2.13.0) — 2026-12-15
 - [mcp\-socialmedia: v1\.2\.0 — v1\.2\.0 — Security audit remediation](https://github.com/2389-research/mcp-socialmedia/releases/tag/v1.2.0) — 2026-11-23
 - [pact: v1\.2\.0](https://github.com/2389-research/pact/releases/tag/v1.2.0) — 2026-11-12
 - [ccvault: v0\.4\.0](https://github.com/2389-research/ccvault/releases/tag/v0.4.0) — 2026-11-05
 - [dippin\-lang: v0\.84\.0](https://github.com/2389-research/dippin-lang/releases/tag/v0.84.0) — 2026-10-29
-- [tracker: v0\.82\.0](https://github.com/2389-research/tracker/releases/tag/v0.82.0) — 2026-10-27
 - [judgement: v0\.0\.4\-rc\.1](https://github.com/2389-research/judgement/releases/tag/v0.0.4-rc.1) — 2026-09-20 · prerelease
 - [observatory: guest\-images\-6\.1\.186](https://github.com/2389-research/observatory/releases/tag/guest-images-6.1.186) — 2026-09-07
 - [pulse: v0\.2\.4](https://github.com/2389-research/pulse/releases/tag/v0.2.4) — 2026-08-12
@@ -54,7 +54,7 @@ We're an applied AI lab in Chicago. We build tools for agents, share our researc
 - [binary\-re](https://github.com/2389-research/binary-re) — Agentic binary reverse engineering for ELF binaries on ARM64, ARMv7, x86\_64 \- hypothesis\-driven analysis with radare2, Ghidra, GDB, QEMU — 24 stars
 - [tracker](https://github.com/2389-research/tracker) — Pipeline engine for multi\-agent LLM workflows, with Dippin pipelines, parallel agents, and a terminal dashboard\. — 24 stars
 - [MermaidKit](https://github.com/2389-research/MermaidKit) — Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core\. No JavaScript, no WebView, zero dependencies\. — 18 stars
-- [thrifty](https://github.com/2389-research/thrifty) — Tiered\-delegation task execution for Claude Code: strong model plans, cheap models execute in parallel, mid model verifies against acceptance criteria\. — 17 stars
+- [thrifty](https://github.com/2389-research/thrifty) — Tiered\-delegation task execution for Claude Code: strong model plans, cheap models execute in parallel, mid model verifies against acceptance criteria\. — 18 stars
 - [mcp\-socialmedia](https://github.com/2389-research/mcp-socialmedia) — MCP server that lets AI agents read and create posts, replies, and team\-based discussions\. — 16 stars
 - [Quoin](https://github.com/2389-research/Quoin) — A native macOS WYSIWYG Markdown editor with an in\-file review loop — suggestions, comments, and tracked changes as plain CriticMarkup bytes\. Native LaTeX math \(Vinculum\) and diagrams \(MermaidKit\), zero JavaScript, byte\-lossless, local\-only\. — 16 stars
 - [simmer](https://github.com/2389-research/simmer) — Iterative artifact refinement with investigation\-first judge board \- constructs problem\-specific judges that read the code, understand the problem, and propose evidence\-based improvements — 16 stars

@@ -1,5 +1,19 @@
 [
   {
+    "name": "tracker",
+    "url": "https://github.com/2389-research/tracker",
+    "description": "Pipeline engine for multi-agent LLM workflows, with Dippin pipelines, parallel agents, and a terminal dashboard.",
+    "language": "Go",
+    "license": "MIT",
+    "stars": 24,
+    "archived": false,
+    "latest_release": {
+      "published": "2026-12-30T19:58:30+00:00",
+      "tag": "v0.83.0",
+      "prerelease": false
+    }
+  },
+  {
     "name": "MermaidKit",
     "url": "https://github.com/2389-research/MermaidKit",
     "description": "Native Mermaid diagrams in Swift — all 30 types, on Apple, Linux, Android, Windows, Flutter and WebAssembly from one layout core. No JavaScript, no WebView, zero dependencies.",
@@ -38,20 +52,6 @@
     "latest_release": {
       "published": "2026-11-05T22:35:10+00:00",
       "tag": "v0.4.0",
-      "prerelease": false
-    }
-  },
-  {
-    "name": "tracker",
-    "url": "https://github.com/2389-research/tracker",
-    "description": "Pipeline engine for multi-agent LLM workflows, with Dippin pipelines, parallel agents, and a terminal dashboard.",
-    "language": "Go",
-    "license": "MIT",
-    "stars": 24,
-    "archived": false,
-    "latest_release": {
-      "published": "2026-10-27T17:37:10+00:00",
-      "tag": "v0.82.0",
       "prerelease": false
     }
   },
@@ -749,7 +749,7 @@
     "description": "Tiered-delegation task execution for Claude Code: strong model plans, cheap models execute in parallel, mid model verifies against acceptance criteria.",
     "language": "Python",
     "license": "MIT",
-    "stars": 17,
+    "stars": 18,
     "archived": false,
     "latest_release": null
   },
@@ -819,7 +819,7 @@
     "description": "Xcode-free iOS development with xtool - build SwiftPM apps on Linux, Windows, and macOS without Xcode",
     "language": "",
     "license": "MIT",
-    "stars": 9,
+    "stars": 10,
     "archived": false,
     "latest_release": null
   }
